@@ -1,0 +1,26 @@
+{
+  "name": "process-friction-miner",
+  "version": "0.1.0",
+  "description": "制度执行摩擦系数挖掘器 - CLI",
+  "main": "bin/cli.js",
+  "bin": {
+    "pfm": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "process-mining",
+    "hospital",
+    "healthcare",
+    "friction-analysis"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "execa": "^8.0.1",
+    "ora": "^5.4.1"
+  }
+}
